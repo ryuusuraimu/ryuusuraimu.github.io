@@ -60,7 +60,7 @@ AIをどれだけ深く使えるかではなく、
 
 ## Projects
 
-### 🦊 Moftail — Shopify-based POD Brand for the US Market
+### 🐦 Moftail — Shopify-based POD Brand for the US Market
 
 <a href="MOFTAIL_REPOSITORY_URL">
   <img src="./assets/Moftail-V2.png" alt="Moftail Shopify POD brand preview" width="320">
